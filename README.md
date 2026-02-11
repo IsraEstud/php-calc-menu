@@ -2,6 +2,10 @@
 
 Actividad 1 para la asignatura de **Web Development Server-Side**.
 
+<p align="center">
+  <img src="image.png" alt="Vista previa del formulario" width="600">
+</p>
+
 ## 🚀 Descripción
 
 Este proyecto consiste en una herramienta de línea de comandos (CLI) escrita en **PHP** que permite realizar las cuatro operaciones matemáticas básicas (suma, resta, multiplicación y división) a través de un menú interactivo.
